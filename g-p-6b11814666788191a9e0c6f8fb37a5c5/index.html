@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#eeeae2" />
+  <meta name="description" content="Portfolio de Eeris: ilustración, tinta, grafito y mundos imaginados." />
+  <title>Eeris — Portfolio creativo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#inicio" aria-label="Eeris, inicio">eeris<span class="wordmark-dot">.</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#contacto">Contacto</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a class="nav-contact" href="galeria.html">Proyectos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> ARTISTA VISUAL · EERIS</p>
+        <h1>Entre tinta<br /><em>y otros mundos.</em></h1>
+        <div class="hero-bottom">
+          <p>Figuras, paisajes y pequeños mundos trazados entre la tinta y el grafito.</p>
+
+        </div>
+      </div>
+      <div class="carousel-wrap">
+      <div class="hero-art hero-carousel" role="region" aria-roledescription="carrusel" aria-label="Proyectos destacados">
+        <div class="carousel-slides">
+          <a class="carousel-slide is-active" href="obra-umbral.html" aria-label="Ver proyecto Umbral, imagen 1 de 6" aria-hidden="false">
+            <div class="project-art ink-birds"><span class="plate-mark">ESTUDIO · 01A</span><i class="bird bird-one"></i><i class="bird bird-two"></i><i class="bird bird-three"></i></div>
+            <span class="carousel-title">Umbral <small>Tinta · Movimiento</small></span>
+          </a>
+          <a class="carousel-slide carousel-slide--2" href="obra-umbral.html" aria-label="Ver proyecto Umbral, imagen 2 de 6" aria-hidden="true" tabindex="-1">
+            <div class="project-art ink-birds"><span class="plate-mark">ESTUDIO · 01B</span><i class="bird bird-one"></i><i class="bird bird-two"></i><i class="bird bird-three"></i></div>
+            <span class="carousel-title">Umbral <small>Tinta · Movimiento</small></span>
+          </a>
+          <a class="carousel-slide carousel-slide--3" href="obra-entre-lineas.html" aria-label="Ver proyecto Entre líneas, imagen 3 de 6" aria-hidden="true" tabindex="-1">
+            <div class="project-art ink-figure"><span class="plate-mark">ESTUDIO · 02A</span><div class="figure-horizon"></div><div class="figure-person"></div></div>
+            <span class="carousel-title">Entre líneas <small>Grafito · Figura y paisaje</small></span>
+          </a>
+          <a class="carousel-slide carousel-slide--4" href="obra-entre-lineas.html" aria-label="Ver proyecto Entre líneas, imagen 4 de 6" aria-hidden="true" tabindex="-1">
+            <div class="project-art ink-figure"><span class="plate-mark">ESTUDIO · 02B</span><div class="figure-horizon"></div><div class="figure-person"></div></div>
+            <span class="carousel-title">Entre líneas <small>Grafito · Figura y paisaje</small></span>
+          </a>
+          <a class="carousel-slide carousel-slide--5" href="obra-raiz-y-viento.html" aria-label="Ver proyecto Raíz y viento, imagen 5 de 6" aria-hidden="true" tabindex="-1">
+            <div class="project-art ink-tree"><span class="plate-mark">ESTUDIO · 03A</span><div class="tree-trunk"></div><div class="tree-crown"></div></div>
+            <span class="carousel-title">Raíz y viento <small>Grafito · Textura</small></span>
+          </a>
+          <a class="carousel-slide carousel-slide--6" href="obra-raiz-y-viento.html" aria-label="Ver proyecto Raíz y viento, imagen 6 de 6" aria-hidden="true" tabindex="-1">
+            <div class="project-art ink-tree"><span class="plate-mark">ESTUDIO · 03B</span><div class="tree-trunk"></div><div class="tree-crown"></div></div>
+            <span class="carousel-title">Raíz y viento <small>Grafito · Textura</small></span>
+          </a>
+        </div>
+        <button class="carousel-control carousel-prev" type="button" aria-label="Diapositiva anterior">‹</button>
+        <button class="carousel-control carousel-next" type="button" aria-label="Diapositiva siguiente">›</button>
+      </div>
+      <div class="carousel-dots" role="group" aria-label="Elegir imagen del carrusel">
+        <button type="button" class="is-active" aria-label="Mostrar imagen 1" aria-pressed="true"></button>
+        <button type="button" aria-label="Mostrar imagen 2" aria-pressed="false"></button>
+        <button type="button" aria-label="Mostrar imagen 3" aria-pressed="false"></button>
+        <button type="button" aria-label="Mostrar imagen 4" aria-pressed="false"></button>
+        <button type="button" aria-label="Mostrar imagen 5" aria-pressed="false"></button>
+        <button type="button" aria-label="Mostrar imagen 6" aria-pressed="false"></button>
+      </div>
+      </div>
+      <div class="hero-meta"><span>PORTFOLIO · OBRA SELECCIONADA</span></div>
+    </section>
+
+    <section class="projects section-wrap" id="proyectos">
+      <div class="section-heading">
+        <p class="eyebrow">01 — TRABAJO SELECCIONADO</p>
+        <h2>Imágenes que<br /><em>cuentan sin ruido.</em></h2>
+        <p class="section-note">Estudios de personajes, atmósferas<br />y lugares que aún no existen.</p>
+      </div>
+      <div class="project-grid">
+        <a class="project-card project-large" href="obra-umbral.html" aria-label="Ver detalles de Umbral">
+          <div class="project-art ink-birds" role="img" aria-label="Composición abstracta de aves en vuelo y pinceladas negras"><span class="plate-mark">ESTUDIO · 01</span><i class="bird bird-one"></i><i class="bird bird-two"></i><i class="bird bird-three"></i><span class="art-note">ESTUDIO DE MOVIMIENTO</span></div>
+          <div class="project-info"><div><h3>Umbral</h3><p>Estudio de tinta · Movimiento</p></div></div>
+        </a>
+        <a class="project-card project-offset" href="obra-entre-lineas.html" aria-label="Ver detalles de Entre líneas">
+          <div class="project-art ink-figure" role="img" aria-label="Figura solitaria frente a un paisaje de tinta y niebla"><span class="plate-mark">ESTUDIO · 02</span><div class="figure-sun"></div><div class="figure-horizon"></div><div class="figure-person"></div><span class="art-note">ESTUDIO DE SILENCIO</span></div>
+          <div class="project-info"><div><h3>Entre líneas</h3><p>Grafito · Figura y paisaje</p></div></div>
+        </a>
+        <a class="project-card" href="obra-raiz-y-viento.html" aria-label="Ver detalles de Raíz y viento">
+          <div class="project-art ink-tree" role="img" aria-label="Árbol expresivo dibujado con líneas de grafito"><span class="plate-mark">ESTUDIO · 03</span><div class="tree-trunk"></div><div class="tree-crown"></div><span class="art-note">ESTUDIO DE TRAZO</span></div>
+          <div class="project-info"><div><h3>Raíz y viento</h3><p>Grafito · Textura</p></div></div>
+        </a>
+        <div class="project-card project-offset">
+          <div class="archive-carousel" role="region" aria-roledescription="carrusel" aria-label="Muestra de todas las obras">
+            <div class="archive-slides">
+              <a class="archive-slide is-active" href="galeria.html" aria-label="Abrir galería completa, vista 1" aria-hidden="false"><div class="project-art ink-birds"><span class="plate-mark">ESTUDIO · 01</span><i class="bird bird-one"></i><i class="bird bird-two"></i><i class="bird bird-three"></i></div><span class="archive-slide-title">Umbral</span></a>
+              <a class="archive-slide" href="galeria.html" aria-label="Abrir galería completa, vista 2" aria-hidden="true" tabindex="-1"><div class="project-art ink-figure"><span class="plate-mark">ESTUDIO · 02</span><div class="figure-sun"></div><div class="figure-horizon"></div><div class="figure-person"></div></div><span class="archive-slide-title">Entre líneas</span></a>
+              <a class="archive-slide" href="galeria.html" aria-label="Abrir galería completa, vista 3" aria-hidden="true" tabindex="-1"><div class="project-art ink-tree"><span class="plate-mark">ESTUDIO · 03</span><div class="tree-trunk"></div><div class="tree-crown"></div></div><span class="archive-slide-title">Raíz y viento</span></a>
+              <a class="archive-slide" href="galeria.html" aria-label="Abrir galería completa, vista 4" aria-hidden="true" tabindex="-1"><div class="project-art ink-orbit"><span class="plate-mark">ESTUDIO · 04</span><i class="orbit-mark orbit-mark-one"></i><i class="orbit-mark orbit-mark-two"></i><span class="orbit-core"></span></div><span class="archive-slide-title">Luz en tránsito</span></a>
+            </div>
+            <button class="archive-control archive-prev" type="button" aria-label="Obra anterior">‹</button><button class="archive-control archive-next" type="button" aria-label="Obra siguiente">›</button>
+          </div>
+          <div class="archive-dots" role="group" aria-label="Elegir obra"><button class="is-active" type="button" aria-label="Mostrar Umbral" aria-pressed="true"></button><button type="button" aria-label="Mostrar Entre líneas" aria-pressed="false"></button><button type="button" aria-label="Mostrar Raíz y viento" aria-pressed="false"></button><button type="button" aria-label="Mostrar Luz en tránsito" aria-pressed="false"></button></div>
+          <a class="project-info archive-info" href="galeria.html"><div><h3>Galería completa</h3><p>Todas las obras · Abrir galería</p></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="sobre-mi">
+      <div class="about-inner">
+        <p class="eyebrow">02 — QUIÉN SOY</p>
+        <div class="about-copy">
+          <h2>Hola, soy Eeris.<br />Dibujo mundos<br /><em>en blanco y negro.</em></h2>
+          <div class="about-text"><p>Me atraen los paisajes silenciosos, las figuras en movimiento y las historias que dejan espacio a la imaginación.</p><p>Trabajo sobre todo con tinta y grafito. Me gusta que se vean el gesto, la textura y las pequeñas imperfecciones del papel.</p><a class="text-link" href="#contacto">Hablemos de arte</a></div>
+        </div>
+        <div class="about-foot"><span>TINTA · GRAFITO · ILUSTRACIÓN · ESTUDIOS</span><span>OBRA EN PROCESO</span></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="eyebrow">¿TIENES ALGO EN MENTE?</p>
+      <div class="footer-cta" id="contacto">Sigamos<br /><em>imaginando.</em></div>
+      <div class="footer-bottom"><a class="wordmark" href="#inicio" aria-label="Eeris, inicio">eeris<span class="wordmark-dot">.</span></a><span>© 2026 EERIS</span><div><a href="#contacto">CONTACTO ↗</a><a href="#inicio">VOLVER ARRIBA ↑</a></div></div>
+    </footer>
+  </main>
+  <script src="carousel.js" defer></script>
+  <script src="archive-carousel.js" defer></script>
+  <script src="hero-network.js" defer></script>
+</body>
+</html>
